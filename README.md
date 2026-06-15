@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LAB 14 – My Portfolio
 
-## Getting Started
+## Descripción del proyecto
 
-First, run the development server:
+Este proyecto consiste en la creación de un portafolio web desarrollado con Next.js, TypeScript y Tailwind CSS. La aplicación presenta información personal, proyectos desarrollados, una sección “Sobre mí” y una página de contacto. Además, incluye optimización SEO mediante metadata, sitemap y robots.txt.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tecnologías utilizadas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* Next.js 14
+* TypeScript
+* React
+* Tailwind CSS
+* Next Image Optimization
+* Vercel (deploy)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Funcionalidades principales
 
-To learn more about Next.js, take a look at the following resources:
+* Página de inicio con presentación personal y proyectos destacados
+* Listado completo de proyectos dinámicos
+* Páginas dinámicas por proyecto
+* Sección “Sobre mí” con información personal y habilidades
+* Página de contacto con enlaces a correo, GitHub y LinkedIn
+* Optimización SEO con metadata en cada página
+* Generación de sitemap.xml dinámico
+* Configuración de robots.txt para motores de búsqueda
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Estructura del proyecto
 
-## Deploy on Vercel
+* `app/` → Rutas principales del sitio
+* `components/` → Componentes reutilizables (Header, Footer, ProjectCard)
+* `lib/` → Datos del portafolio
+* `types/` → Tipos de TypeScript
+* `app/sitemap.ts` → Sitemap dinámico
+* `app/robots.ts` → Configuración de robots
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Despliegue
+
+El proyecto fue desplegado en Vercel y se encuentra disponible en el siguiente enlace:
+
+[https://lab-14-my-portafolio.vercel.app](https://lab-14-my-portafolio.vercel.app)
+
+---
+
+## Repositorio
+
+[https://github.com/lynmad05/LAB14-my-portfolio.git](https://github.com/lynmad05/LAB14-my-portfolio.git)
+
+---
+
+## Autor
+
+Desarrollado como parte del Laboratorio 14 – Portafolio Web con SEO.
